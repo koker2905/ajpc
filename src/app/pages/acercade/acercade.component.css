@@ -1,0 +1,53 @@
+.acerca-container {
+  
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 2rem;
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .titulo-principal {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #001880;
+  }
+  
+  .seccion {
+    margin-bottom: 2.5rem;
+  }
+  
+  .seccion h2 {
+    color: #001880;
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .seccion p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 0.8rem;
+  }
+  
+  ul {
+    list-style: none;
+    padding-left: 1rem;
+  }
+  
+  ul li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.2rem;
+  }
+  
+  ul li::before {
+    content: "✔️";
+    position: absolute;
+    left: 0;
+  }
+  

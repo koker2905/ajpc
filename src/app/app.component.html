@@ -1,0 +1,38 @@
+
+
+<header class="custom-toolbar" [class.shrink]="isShrunk"> 
+    
+  <div class="imagen-logo">
+  <!-- <img src='assets/imagenes/camas.jpg' alt="Logo 1" (click)="goToInicio()"> 
+  <img src='assets/imagenes/fabricacion.jpg' alt="Logo 1" (click)="goToInicio()">  -->
+</div>
+
+  <div class="botones">
+    <div class="botones-rec">
+
+      <button class="btninicio" (click)="goToInicio()">Inicio</button>
+
+      <div class="dropdown" >
+        <button class="btnacercade dropdown-toggle" (click)="toggleDropdown()">Catalogo</button>
+        <div class="dropdown-menu" *ngIf="dropdownAbierto">
+          <button (click)="filtrarPorTipo('')">Todas</button>
+          <button (click)="filtrarPorTipo('casa')">Equipos Medicos</button>
+          <button (click)="filtrarPorTipo('casa rentera')">Ambulancias</button>
+        </div>
+      </div>
+      
+      <button class="btnacercade" *ngIf="!isLoggedIn" (click)="goToAcercaDe()">Acerca de</button>
+      <button class="btnacercade" *ngIf="isLoggedIn" (click)="goToMantenimiento()">Matenimiento</button>
+      <button class="btninicio" *ngIf="!isLoggedIn" (click)="openLoginModal()">Iniciar sesión</button>  
+      <button class="btninicio" *ngIf="isLoggedIn" (click)="cerrarSesion()">Cerrar sesión</button>
+
+      <app-login-modal *ngIf="showLoginModal" (close)="closeLoginModal()"></app-login-modal>
+   
+      
+    </div>
+  </div>
+  </header>
+
+
+
+<router-outlet></router-outlet>
